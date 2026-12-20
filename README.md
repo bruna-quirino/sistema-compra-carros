@@ -1,10 +1,10 @@
 # Sistema de Compra de Carros
 
-Projeto acadêmico desenvolvido em linguagem C como parte dos meus estudos em Engenharia de Software.
+Projeto desenvolvido em linguagem C como parte dos meus estudos em Engenharia de Software.
 
 ## Sobre o projeto
 
-O sistema simula o atendimento inicial de uma concessionária, permitindo cadastrar dados de um cliente, informar seu orçamento e consultar veículos disponíveis dentro da faixa de preço escolhida.
+O sistema simula o atendimento de uma concessionária, permitindo cadastrar dados de clientes, informar o orçamento disponível e consultar veículos compatíveis com a faixa de preço escolhida.
 
 ## Funcionalidades
 
@@ -19,7 +19,8 @@ O sistema simula o atendimento inicial de uma concessionária, permitindo cadast
 
 - Linguagem C
 - GCC
-- Git e GitHub
+- Git
+- GitHub
 
 ## Como executar
 
@@ -40,16 +41,16 @@ gcc main.c -o sistema
 
 ## Faixas de preço
 
-| Faixa de orçamento | Veículos disponíveis |
+| Faixa de orçamento | Quantidade de veículos |
 |---|---:|
 | R$ 12.000 a R$ 30.000 | 11 |
 | Acima de R$ 30.000 até R$ 70.000 | 5 |
 
-*Os veículos e preços são fictícios e utilizados apenas para fins acadêmicos.*
+*Os veículos e preços apresentados são fictícios e utilizados exclusivamente para fins acadêmicos.*
 
 ## Status do projeto
 
-Em desenvolvimento. Este é meu primeiro projeto acadêmico em C, com possibilidade de implementação de novas funcionalidades.
+Projeto em desenvolvimento, com funcionalidades básicas de cadastro e consulta de veículos já implementadas. Novas etapas serão adicionadas conforme a evolução do projeto.
 
 ---
 
